@@ -1,0 +1,51 @@
+{
+  "test_accuracy": 0.9156378600823045,
+  "test_loss": 0.30512759811532353,
+  "avg_precision": 0.8989793669964247,
+  "avg_recall": 0.9201949265466289,
+  "avg_f1": 0.9058853840956956,
+  "per_class": {
+    "cirriform": {
+      "precision": 0.8555555555555555,
+      "recall": 1.0,
+      "f1": 0.9221556886227545,
+      "samples": 77
+    },
+    "clear sky": {
+      "precision": 0.9846153846153847,
+      "recall": 1.0,
+      "f1": 0.9922480620155039,
+      "samples": 64
+    },
+    "cumulonimbus": {
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "f1": 0.8,
+      "samples": 11
+    },
+    "cumulus": {
+      "precision": 1.0,
+      "recall": 0.8583333333333333,
+      "f1": 0.9237668161434978,
+      "samples": 120
+    },
+    "high cumuliform": {
+      "precision": 0.8727272727272727,
+      "recall": 0.9320388349514563,
+      "f1": 0.9014084507042254,
+      "samples": 103
+    },
+    "stratiform": {
+      "precision": 1.0,
+      "recall": 0.925,
+      "f1": 0.961038961038961,
+      "samples": 40
+    },
+    "stratocumulus": {
+      "precision": 0.8656716417910447,
+      "recall": 0.8169014084507042,
+      "f1": 0.8405797101449275,
+      "samples": 71
+    }
+  }
+}
